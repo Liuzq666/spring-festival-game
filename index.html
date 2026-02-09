@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>春节传统文化闯关游戏</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 春节装饰元素 -->
+        <div class="lantern lantern-1"></div>
+        <div class="lantern lantern-2"></div>
+        <div class="firecracker firecracker-1"></div>
+        <div class="firecracker firecracker-2"></div>
+        <div class="fortune-symbol fortune-symbol-1">福</div>
+        <div class="fortune-symbol fortune-symbol-2">春</div>
+        <div class="red-envelope red-envelope-1"></div>
+        <div class="red-envelope red-envelope-2"></div>
+        <div class="red-envelope red-envelope-3"></div>
+        <div class="red-envelope red-envelope-4"></div>
+        
+        <!-- 游戏标题 -->
+        <header>
+            <h1 class="game-title">🏮 春节传统文化闯关游戏 🧧</h1>
+            <p class="subtitle">传承中华文化，感受春节魅力</p>
+        </header>
+        
+        <!-- 游戏区域 -->
+        <main>
+            <!-- 开始界面 -->
+            <section id="start-screen" class="screen active">
+                <div class="welcome-card">
+                    <h2>🎉 新年快乐！</h2>
+                    <p>欢迎来到春节传统文化闯关游戏！</p>
+                    <p>通过5个不同难度的关卡，体验中华文化的博大精深。</p>
+                    <ul class="levels-preview">
+                        <li>🎯 入门：对联配对</li>
+                        <li>📜 初级：诗词填空</li>
+                        <li>💬 中级：成语接龙</li>
+                        <li>💡 高级：歇后语猜谜</li>
+                        <li>🎊 专家级：综合挑战</li>
+                    </ul>
+                    <button id="start-btn" class="btn btn-large">开始游戏</button>
+                </div>
+            </section>
+            
+            <!-- 游戏界面 -->
+            <section id="game-screen" class="screen">
+                <div class="game-header">
+                    <div class="level-indicator">
+                        <span>第 <span id="current-level">1</span> 关</span>
+                        <span>/ <span id="total-levels">5</span></span>
+                    </div>
+                    <div class="score-board">
+                        <span>得分: <span id="score">0</span></span>
+                    </div>
+                </div>
+                
+                <div class="challenge-area">
+                    <div id="question-container">
+                        <!-- 问题会动态加载到这里 -->
+                    </div>
+                    
+                    <div id="answer-container">
+                        <!-- 答案输入/选择区域 -->
+                    </div>
+                    
+                    <div class="controls">
+                        <button id="submit-btn" class="btn">提交答案</button>
+                        <button id="next-btn" class="btn hidden">下一关</button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 结束界面 -->
+            <section id="end-screen" class="screen">
+                <div class="result-card">
+                    <h2>🎊 恭喜通关！</h2>
+                    <p>您的最终得分是：<span id="final-score">0</span> 分</p>
+                    <p>您已完成所有春节传统文化挑战！</p>
+                    <button id="restart-btn" class="btn btn-large">重新开始</button>
+                </div>
+            </section>
+        </main>
+        
+        <!-- 底部装饰 -->
+        <footer>
+            <p>© 2026 春节传统文化游戏 | 传承中华文化</p>
+        </footer>
+    </div>
+    
+    <script src="js/game.js"></script>
+</body>
+</html>
